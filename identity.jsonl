@@ -1,0 +1,2 @@
+{"timestamp":"2026-01-01T01:00:00+01:00","source":"identity","event_id":"id-1","asset":"demo-stage-api","action":"login"}
+{"timestamp":"2026-01-01T00:02:00Z","source":"identity","event_id":"id-2","asset":"demo-dev-db","action":"login"}

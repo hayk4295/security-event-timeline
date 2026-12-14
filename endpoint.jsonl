@@ -1,0 +1,2 @@
+{"timestamp":"2026-01-01T00:09:00Z","source":"endpoint","event_id":"ep-2","asset":"demo-stage-api","action":"agent heartbeat"}
+{"timestamp":"2026-01-01T00:01:15Z","source":"endpoint","event_id":"ep-1","asset":"demo-stage-api","action":"scheduled inventory update"}
